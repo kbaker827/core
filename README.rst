@@ -1,10 +1,6 @@
 Home Assistant |Chat Status|
 =================================================================================
 
-.. image:: https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png
-   :target: https://buymeacoffee.com/goofoo
-   :alt: Buy Me a Coffee
-
 Open source home automation that puts local control and privacy first. Powered by a worldwide community of tinkerers and DIY enthusiasts. Perfect to run on a Raspberry Pi or a local server.
 
 Check out `home-assistant.io <https://home-assistant.io>`__ for `a
